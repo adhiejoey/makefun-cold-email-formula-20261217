@@ -1,0 +1,17 @@
+# Fixed Before Lunch
+
+[![make.fun · u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/adhiejoey/makefun-cold-email-formula-20261217/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68/adhiejoey/makefun-cold-email-formula-20261217/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68)
+
+18 words (cap <40) (118 characters, 18 words). Entry for make.fun's bounty
+`u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68`.
+
+## Run it
+
+```sh
+python3 -P -s main.py
+```
+
+Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`, local
+`output/` fallback). Python standard library only. MIT licensed.
